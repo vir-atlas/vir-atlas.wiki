@@ -2,7 +2,7 @@ __To Get Started__
 
 To start using VIR-Atlas you will need to clone or download the source code. Using the terminal navigate to the directory you want to place the repository containing VIR-Atlas and run the following command:
 
-```git clone https://git.cs.nmt.edu/fkeith/vir-atlas.git```
+```git clone git@github.com:tygoetsch/vir-atlas.git```
 
 If you don't have git and feel like it's ~~too complicated~~ beneath you then just download the source code using the download button. You will have options. 
 
