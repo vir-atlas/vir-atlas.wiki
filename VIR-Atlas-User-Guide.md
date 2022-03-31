@@ -92,4 +92,10 @@ When you save a VIR-Atlas map to file it generates a VMAP file. This is just a [
 
 Saving your generated map to a VMAP file makes it easy for the next time you want to start up VIR-Atlas and look at some data set you already accessed in the past. When you select the **FILE->Load Previous File** option in the menu bar, VIR-Atlas prompts for the aforementioned VMAP file type. If you try to load something else you *will* be met with the fact that no other file type will appear in the browser window.
 
-### Contributors: Sophia Novo-Gradac, Marisa Loraas, Franklin Keithley, Brynn Charity, Tenise Stansfield, Timothy Goetsch
+### Contributors:
+* Sophia Novo-Gradac
+* Marisa Loraas
+* Franklin Keithley
+* Brynn Charity
+* Tenise Stansfield
+* Timothy Goetsch
