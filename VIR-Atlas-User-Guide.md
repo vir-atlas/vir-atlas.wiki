@@ -1,5 +1,3 @@
-## Contributors: Sophia Novo-Gradac, Marisa Loraas, Franklin Keithley, Brynn Charity, Tenise Stansfield, Timothy Goetsch
-
 __To Get Started__
 
 To start using VIR-Atlas you will need to clone or download the source code. Using the terminal navigate to the directory you want to place the repository containing VIR-Atlas and run the following command:
@@ -93,3 +91,5 @@ When you select the **FILE->Open New Files** option in the menu bar, VIR-Atlas p
 When you save a VIR-Atlas map to file it generates a VMAP file. This is just a [pickle dump](https://docs.python.org/3/library/pickle.html), so those of you that like pickles will like this. We place a ".vmap" extension on the filename for ease of finding in the future.
 
 Saving your generated map to a VMAP file makes it easy for the next time you want to start up VIR-Atlas and look at some data set you already accessed in the past. When you select the **FILE->Load Previous File** option in the menu bar, VIR-Atlas prompts for the aforementioned VMAP file type. If you try to load something else you *will* be met with the fact that no other file type will appear in the browser window.
+
+### Contributors: Sophia Novo-Gradac, Marisa Loraas, Franklin Keithley, Brynn Charity, Tenise Stansfield, Timothy Goetsch
