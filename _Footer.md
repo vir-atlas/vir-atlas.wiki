@@ -1,1 +1,1 @@
-Contributors: Sophia Novo-Gradac, Franklin Keithley, Marisa Loraas, Timothy Goetsch, Tenise Stansfield, Brynn Charity
+# Contributors: Sophia Novo-Gradac, Franklin Keithley, Marisa Loraas, Timothy Goetsch, Tenise Stansfield, Brynn Charity
