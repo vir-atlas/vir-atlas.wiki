@@ -1,3 +1,5 @@
+## Contributors: Sophia Novo-Gradac, Marisa Loraas, Franklin Keithley, Brynn Charity, Tenise Stansfield, Timothy Goetsch
+
 __To Get Started__
 
 To start using VIR-Atlas you will need to clone or download the source code. Using the terminal navigate to the directory you want to place the repository containing VIR-Atlas and run the following command:
